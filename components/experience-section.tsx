@@ -18,7 +18,7 @@ const experiences = [
     title: "Software Engineer",
     company: "Avonet Technologies",
     location: "Colombo, Sri Lanka · Hybrid",
-    period: "Aug 2025 - Present",
+    period: "Aug 2025 - Dec 2026",
     isCurrent: true,
     description:
       "Full-time from Aug 2025, continuing on a contract basis since Aug 2026.",
